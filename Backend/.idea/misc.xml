@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/PolizenIms/Eureka/Eureka/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/ApiGateWay/ApiGateWay/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/Claims/Claims/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/Dashboard/Dashboard/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/Notification/Notification/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/Policy/Policy/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/PolicyAssign/PolicyAssign/pom.xml" />
+        <option value="$PROJECT_DIR$/PolizenIms/Users/Users/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="temurin-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
