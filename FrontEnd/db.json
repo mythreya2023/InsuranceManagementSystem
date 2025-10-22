@@ -1,0 +1,434 @@
+{
+  "users": [
+    {
+      "user_id": "admin001",
+      "email": "admin@insurems.com",
+      "password": "admin123",
+      "mobile_number": 9999999999,
+      "roles": "ADMIN",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "user_id": "agent001",
+      "email": "agent1@insurems.com",
+      "password": "agent123",
+      "mobile_number": 9876543210,
+      "roles": "AGENT",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "user_id": "agent002",
+      "email": "agent2@insurems.com",
+      "password": "agent123",
+      "mobile_number": 9876543220,
+      "roles": "AGENT",
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "user_id": "customer001",
+      "email": "john.smith@gmail.com",
+      "password": "customer123",
+      "mobile_number": 9876543211,
+      "roles": "CUSTOMER",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "user_id": "customer002",
+      "email": "jane.doe@gmail.com",
+      "password": "customer123",
+      "mobile_number": 9876543212,
+      "roles": "CUSTOMER",
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "user_id": "customer003",
+      "email": "mike.wilson@gmail.com",
+      "password": "customer123",
+      "mobile_number": 9876543213,
+      "roles": "CUSTOMER",
+      "created_at": "2024-01-03T00:00:00Z",
+      "updated_at": "2024-01-03T00:00:00Z"
+    }
+  ],
+  "admin": [
+    {
+      "id": 1,
+      "admin_id": "ADMIN001",
+      "name": "Anand Kumar",
+      "email": "admin@insurems.com",
+      "phone": "9999999999",
+      "department": "IT Administration",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "agent": [
+    {
+      "id": 1,
+      "agent_id": "AGENT001",
+      "name": "Aranav Kumare",
+      "email": "agent1@insurems.com",
+      "contact_info": "987654321",
+      "admin_id": "ADMIN001",
+      "status": "Inactive",
+      "customerCount": 12,
+      "rating": 4.5,
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2025-08-25T06:52:20.849Z"
+    },
+    {
+      "id": 2,
+      "agent_id": "AGENT002",
+      "name": "Sarah Johnson",
+      "email": "agent2@insurems.com",
+      "contact_info": 9876543220,
+      "admin_id": "ADMIN001",
+      "status": "Active",
+      "customerCount": 8,
+      "rating": 4.2,
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "id": 1755533155134,
+      "agent_id": "AGENT003",
+      "name": "Jane Doeeo",
+      "email": "jane.dooe@gmail.com",
+      "contact_info": "9876543212",
+      "admin_id": "ADMIN001",
+      "status": "Active",
+      "customerCount": 0,
+      "rating": 0,
+      "created_at": "2025-08-18T16:05:55.134Z",
+      "updated_at": "2025-08-18T16:05:55.134Z"
+    }
+  ],
+  "customer": [
+    {
+      "id": 1,
+      "customer_id": "CUST002",
+      "name": "Jane Doeeooooooo",
+      "email": "jane.doe@gmail.com",
+      "phone": "9876543212",
+      "address": "456 Oak Avenue, Delhi, India",
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2025-08-18T09:02:07.935Z"
+    },
+    {
+      "id": 3,
+      "customer_id": "CUSTOMER003",
+      "name": "Mike Wilson",
+      "email": "mike.wilson@gmail.com",
+      "phone": "9876543213",
+      "address": "789 Pine Road, Bangalore, Karnataka",
+      "created_at": "2024-01-03T00:00:00Z",
+      "updated_at": "2024-01-03T00:00:00Z"
+    },
+    {
+      "customer_id": "TEST_CUST_001",
+      "name": "Test Customer",
+      "email": "test@example.com",
+      "phone": "1234567890",
+      "address": "Test Address",
+      "created_at": "2025-08-14T09:04:09.356Z",
+      "updated_at": "2025-08-14T09:04:09.356Z",
+      "id": 4
+    },
+    {
+      "id": 1755531843150,
+      "customer_id": "CUST004",
+      "name": "Bharath Raj",
+      "email": "bharath@gmail.com",
+      "phone": "06281578789",
+      "address": "Andhra Pradesh, India",
+      "pwd": "default@123",
+      "created_at": "2025-08-18T15:44:03.150Z",
+      "updated_at": "2025-08-18T15:44:03.150Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 7896,
+      "customer_id": "CUST001",
+      "name": "John Go...vcer",
+      "email": "john.smithh@gmail.com",
+      "contact": "1234567898",
+      "address": "123 Main Street, City",
+      "policies": 4,
+      "premium": "₹0₹15,000",
+      "coverage": "₹20 Lakhs",
+      "allPolicies": [],
+      "updated_at": "2025-09-02T05:25:05.241Z"
+    },
+    {
+      "id": 7897,
+      "customer_id": "CUST002",
+      "name": "Sarah Johnson",
+      "email": "sarah@gmail.com",
+      "contact": "9876543210",
+      "address": "456 Oak Avenue, City",
+      "policies": 3,
+      "premium": "₹47300",
+      "coverage": "₹15 Lakhs",
+      "allPolicies": [
+        {
+          "name": "HCare Plus",
+          "id": 1,
+          "premium": 12000,
+          "coverage": "₹8Lakhs"
+        },
+        {
+          "name": "Family Shield",
+          "id": 2,
+          "premium": 23000,
+          "coverage": "₹7Lakhs"
+        },
+        {
+          "name": "CareShield Plus",
+          "id": 1755498583162,
+          "premium": 12300,
+          "coverage": 500000
+        }
+      ]
+    },
+    {
+      "id": 1755531843150,
+      "customer_id": "CUST003",
+      "name": "Bharath Raj",
+      "email": "bharath@gmail.com",
+      "contact": "9876543210",
+      "address": "456 Oak Avenue, City",
+      "policies": 4,
+      "premium": "₹0₹12,300",
+      "coverage": "₹15 Lakhs",
+      "allPolicies": []
+    },
+    {
+      "id": 1755583457054,
+      "customer_id": "CUST004",
+      "name": "Mythreya",
+      "email": "2431359@cognizant.com",
+      "contact": "06281578789",
+      "address": "qghjkjhgfdzxcvbnbxzxcvbzxvbrfvxgdfgxfhjcfgzdfxc",
+      "phone": "9",
+      "policies": 1,
+      "premium": "₹0₹25,000",
+      "coverage": "",
+      "allPolicies": [
+        {
+          "name": "Family Protection Plan",
+          "id": 2,
+          "premium": "₹25,000",
+          "coverage": "₹10,00,000"
+        }
+      ]
+    },
+    {
+      "id": 1755679611366,
+      "customer_id": "CUST005",
+      "name": "raks",
+      "email": "raks@gmail.com",
+      "contact": "83223211223",
+      "address": "qdwdewcewfcewfcfc",
+      "policies": 1,
+      "premium": "₹0₹25,000",
+      "coverage": "",
+      "allPolicies": [
+        {
+          "name": "Family Protection Plan",
+          "id": 2,
+          "premium": "₹25,000",
+          "coverage": "₹10,00,000"
+        }
+      ]
+    },
+    {
+      "id": 1756092859648,
+      "customer_id": "CUST006",
+      "name": "efewafedf",
+      "email": "wdawadd@gam.com",
+      "contact": "456789",
+      "address": "dsfewfed",
+      "policies": 1,
+      "premium": "₹0₹25,000",
+      "coverage": "",
+      "allPolicies": [
+        {
+          "name": "Family Protection Plan",
+          "id": 2,
+          "premium": "₹25,000",
+          "coverage": "₹1,000,000"
+        }
+      ]
+    },
+    {
+      "id": 1756104665194,
+      "customer_id": "CUST007",
+      "name": "crs",
+      "email": "txbedtw@gam.com",
+      "contact": "45342534543",
+      "address": "fcaerce",
+      "policies": 0,
+      "premium": "",
+      "coverage": "",
+      "allPolicies": []
+    }
+  ],
+  "policies": [
+    {
+      "id": 1,
+      "policy_id": "POL001",
+      "policy_name": "Health Care",
+      "customer_id": "CUST001",
+      "agent_id": "AGENT001",
+      "premium_amount": 15000,
+      "coverage_amount": 500000,
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31",
+      "status": "active",
+      "created_at": "2024-01-01T00:00:00Z",
+      "type": "Health Insurance",
+      "validity": 12,
+      "updated_at": "2025-08-25T06:52:54.712Z"
+    },
+    {
+      "id": 2,
+      "policy_id": "POL002",
+      "policy_name": "Family Protection Plan",
+      "customer_id": "CUST002",
+      "agent_id": "AGENT001",
+      "premium_amount": 25000,
+      "coverage_amount": 1000000,
+      "start_date": "2024-01-15",
+      "end_date": "2024-12-31",
+      "status": "active",
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": 1755498583162,
+      "policy_id": "POL003",
+      "policy_name": "CareShield Plus",
+      "type": "Health Insurance",
+      "coverage_amount": 500000,
+      "premium_amount": 12300,
+      "validity": 12,
+      "status": "active",
+      "created_at": "2025-08-18T06:29:43.162Z",
+      "updated_at": "2025-08-18T06:29:43.163Z"
+    }
+  ],
+  "claims": [
+    {
+      "id": 1,
+      "claim_id": "CLM001",
+      "policy_id": "POL001",
+      "customer_id": "CUST001",
+      "agent_id": "AGENT001",
+      "claim_amount": 50000,
+      "claim_reason": "Medical Treatment",
+      "status": "rejected",
+      "submitted_date": "2024-02-01",
+      "created_at": "2024-02-01T00:00:00Z",
+      "customer_name": "Unknown Customer",
+      "customer_email": "",
+      "policy_name": "Health Care+",
+      "rejected_date": "2025-08-17T19:15:51.870Z"
+    },
+    {
+      "id": 2,
+      "claim_id": "CLM002",
+      "policy_id": "POL002",
+      "customer_id": "CUST002",
+      "agent_id": "AGENT002",
+      "claim_amount": 75000,
+      "claim_reason": "Accident Coverage",
+      "status": "approved",
+      "submitted_date": "2024-02-15",
+      "created_at": "2024-02-15T00:00:00Z"
+    },
+    {
+      "claim_id": "CLM561555",
+      "policy_id": "POL001",
+      "customer_id": "customer001",
+      "agent_id": "AGENT001",
+      "claim_amount": 499999,
+      "claim_reason": "medical",
+      "incident_date": "2025-08-08",
+      "description": "s;lakf;salkd;aslkjfd;alskjfd;alskdjf;laskd",
+      "status": "approved",
+      "submitted_date": "2025-08-15T18:46:01.555Z",
+      "created_at": "2025-08-15T18:46:01.555Z",
+      "documents_count": 1,
+      "id": 3,
+      "customer_name": "Unknown Customer",
+      "customer_email": "",
+      "policy_name": "Health Care+",
+      "approved_date": "2025-08-17T19:15:46.803Z"
+    },
+    {
+      "claim_id": "CLM332462",
+      "policy_id": "POL001",
+      "customer_id": "customer001",
+      "agent_id": "AGENT001",
+      "claim_amount": 1234567,
+      "claim_reason": "aqsdfghj",
+      "incident_date": "2025-08-18",
+      "description": "awsedrftgyhjnm",
+      "status": "approved",
+      "submitted_date": "2025-08-25T03:42:12.462Z",
+      "created_at": "2025-08-25T03:42:12.462Z",
+      "documents_count": 0,
+      "id": 4,
+      "customer_name": "Unknown Customer",
+      "customer_email": "",
+      "policy_name": "Health Care",
+      "approved_date": "2025-08-25T06:53:27.621Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": "ADMIN001",
+      "title": "System Maintenance",
+      "message": "Scheduled maintenance on Sunday",
+      "type": "system",
+      "read": false,
+      "created_at": "2024-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": "CUST001",
+      "title": "Policy Renewal Reminder",
+      "message": "Your policy expires in 30 days",
+      "type": "reminder",
+      "read": false,
+      "created_at": "2024-01-02T09:00:00Z"
+    },
+    {
+      "id": 1755461698236,
+      "title": "Test",
+      "message": "This is test..",
+      "type": "system",
+      "target_audience": "all",
+      "user_id": "ALL"
+    },
+    {
+      "id": 1755461698237,
+      "title": "New Notification",
+      "message": "This policy is updated",
+      "type": "policy_update",
+      "read": false,
+      "created_at": "2025-08-19T04:49:11.471Z",
+      "target_audience": "agents",
+      "user_id": "AGENT",
+      "created_by": "ADMIN001",
+      "updated_at": "2025-08-19T04:49:11.471Z",
+      "status": "active"
+    }
+  ]
+}
