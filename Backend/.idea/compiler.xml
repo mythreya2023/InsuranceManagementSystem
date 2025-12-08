@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Policy" />
+        <module name="Dashboard" />
+        <module name="Eureka" />
+        <module name="ApiGateWay" />
+        <module name="Notification" />
+      </profile>
+      <profile name="Annotation profile for Users" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.40/lombok-1.18.40.jar" />
+        </processorPath>
+        <module name="Users" />
+        <module name="PolicyAssign" />
+        <module name="Claims" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ApiGateWay" options="-parameters" />
+      <module name="Claims" options="-parameters" />
+      <module name="Dashboard" options="-parameters" />
+      <module name="Eureka" options="-parameters" />
+      <module name="Notification" options="-parameters" />
+      <module name="Policy" options="-parameters" />
+      <module name="PolicyAssign" options="-parameters" />
+      <module name="Users" options="-parameters" />
+    </option>
+  </component>
+</project>
